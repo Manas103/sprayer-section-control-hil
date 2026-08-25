@@ -1,0 +1,20 @@
+trace: /tmp/sprayer_data/single_pass.csv
+n_passes: 1
+boom_width_ft: 120.0000
+pass_length_ft: 150.0000
+dt_s: 0.0189
+oracle_cell_in: 2.0000
+control_cell_in: 2.0000
+threshold: 0.5000
+delay_ms: 0.0000
+delay_ticks: 0
+total_ticks: 450
+field_width_in: 1440.0000
+field_height_in: 1800.0000
+oracle_grid: 720 x 900 cells
+total_cells: 648000
+zero_cells: 0
+covered_cells: 648000
+multi_cells: 0
+overlap_pct: 0.000000
+skip_pct: 0.000000

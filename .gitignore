@@ -1,0 +1,15 @@
+# Build outputs. Regenerate with:
+#   cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build
+build/
+*.o
+*.obj
+*.exe
+
+# Full generated GPS traces (regenerated with tools/gen_trace.py; only a
+# 200-row sample is committed at docs/trace_final_sample.csv).
+data/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
