@@ -9,6 +9,12 @@ build/
 # 200-row sample is committed at docs/trace_final_sample.csv).
 data/*.csv
 
+# Mowing acceptance-harness scratch scenarios (regenerated with
+# tools/run_mow_acceptance.py; only docs/mow_acceptance_output.txt, the
+# harness's own summary, is committed).
+data/mow_acceptance/
+__pycache__/
+
 # IDE / OS
 .vscode/
 .idea/

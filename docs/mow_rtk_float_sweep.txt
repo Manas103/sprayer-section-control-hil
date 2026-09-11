@@ -1,0 +1,14 @@
+gnss_quality: rtk_float
+sigma_m: 0.3000
+width_m: 40.0000
+height_m: 25.0000
+tick_step_m: 0.1000
+reps: 200
+base_seed: 1000
+points_per_rep: 1301
+pooled_samples: 260200
+mean_excursion_m: 0.120486
+p50_excursion_m: 0.002043
+p95_excursion_m: 0.494658
+p99_excursion_m: 0.697993
+max_excursion_m: 1.418841

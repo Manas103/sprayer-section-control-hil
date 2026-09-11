@@ -40,6 +40,20 @@ public:
     int nx() const { return nx_; }
     int ny() const { return ny_; }
     double cell_in() const { return cell_in_; }
+    double width_in() const { return width_in_; }
+    double height_in() const { return height_in_; }
+
+    // Raw per-cell touch count (0..255), out-of-range clamped to 0 rather
+    // than throwing. Additive accessor: unused by the sprayer profile's own
+    // scoring path (which only ever asks for aggregate stats over a rect),
+    // added for the mowing profile's per-cell interior-of-boundary masking,
+    // where "unit" is meters rather than inches (this class does its own
+    // arithmetic unit-agnostically; the sprayer profile just always calls
+    // it in inches).
+    uint8_t raw_count(int ix, int iy) const {
+        if (ix < 0 || ix >= nx_ || iy < 0 || iy >= ny_) return 0;
+        return counts_[static_cast<size_t>(iy) * static_cast<size_t>(nx_) + static_cast<size_t>(ix)];
+    }
 
     // Mark [x_lo, x_hi) x [y_lo, y_hi) as sprayed once. Clipped to the grid
     // extents. Counts saturate at 255 (irrelevant here: no cell is ever

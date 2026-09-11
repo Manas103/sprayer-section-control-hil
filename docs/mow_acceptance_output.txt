@@ -1,0 +1,90 @@
+=== Mowing acceptance harness ===
+defect_coverage_0: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_1: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_2: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_3: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_4: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_5: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_6: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_7: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_8: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_coverage_9: defect=coverage expected=REQ-MOW-01 fired=['REQ-MOW-01'] HELD
+defect_overlap_0: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_1: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_2: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_3: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_4: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_5: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_6: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_7: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_8: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_overlap_9: defect=overlap expected=REQ-MOW-02 fired=['REQ-MOW-02'] HELD
+defect_skip_0: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_1: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_2: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_3: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_4: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_5: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_6: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_7: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_8: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_skip_9: defect=skip expected=REQ-MOW-03 fired=['REQ-MOW-01', 'REQ-MOW-03'] HELD
+defect_excursion_0: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_1: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_2: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_3: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_4: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_5: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_6: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_7: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_8: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+defect_excursion_9: defect=excursion expected=REQ-MOW-04 fired=['REQ-MOW-04'] HELD
+clean_0: defect=none expected=None fired=none HELD
+clean_1: defect=none expected=None fired=none HELD
+clean_2: defect=none expected=None fired=none HELD
+clean_3: defect=none expected=None fired=none HELD
+clean_4: defect=none expected=None fired=none HELD
+clean_5: defect=none expected=None fired=none HELD
+clean_6: defect=none expected=None fired=none HELD
+clean_7: defect=none expected=None fired=none HELD
+clean_8: defect=none expected=None fired=none HELD
+clean_9: defect=none expected=None fired=none HELD
+clean_10: defect=none expected=None fired=none HELD
+clean_11: defect=none expected=None fired=none HELD
+clean_12: defect=none expected=None fired=none HELD
+clean_13: defect=none expected=None fired=none HELD
+clean_14: defect=none expected=None fired=none HELD
+clean_15: defect=none expected=None fired=none HELD
+clean_16: defect=none expected=None fired=none HELD
+clean_17: defect=none expected=None fired=none HELD
+clean_18: defect=none expected=None fired=none HELD
+clean_19: defect=none expected=None fired=none HELD
+clean_20: defect=none expected=None fired=none HELD
+clean_21: defect=none expected=None fired=none HELD
+clean_22: defect=none expected=None fired=none HELD
+clean_23: defect=none expected=None fired=none HELD
+clean_24: defect=none expected=None fired=none HELD
+clean_25: defect=none expected=None fired=none HELD
+clean_26: defect=none expected=None fired=none HELD
+clean_27: defect=none expected=None fired=none HELD
+clean_28: defect=none expected=None fired=none HELD
+clean_29: defect=none expected=None fired=none HELD
+clean_30: defect=none expected=None fired=none HELD
+clean_31: defect=none expected=None fired=none HELD
+clean_32: defect=none expected=None fired=none HELD
+clean_33: defect=none expected=None fired=none HELD
+clean_34: defect=none expected=None fired=none HELD
+clean_35: defect=none expected=None fired=none HELD
+clean_36: defect=none expected=None fired=none HELD
+clean_37: defect=none expected=None fired=none HELD
+clean_38: defect=none expected=None fired=none HELD
+clean_39: defect=none expected=None fired=none HELD
+
+seeded_defects_held_with_correct_requirement: 40 / 40
+false_holds_over_clean_runs: 0 / 40
+
+=== SUMMARY ===
+defects_held=40
+defects_total=40
+false_holds=0
+clean_total=40

@@ -19,6 +19,13 @@ include_directories(include)
 add_executable(sprayer_bench src/bench_main.cpp)
 add_executable(sprayer_tests tests/cpp/test_main.cpp)
 
+# Mowing coverage and boundary-validation profile (independent of the
+# sprayer profile above; see README's "Mowing coverage and
+# boundary-validation profile" section).
+add_executable(mow_bench src/mow_bench_main.cpp)
+add_executable(mow_boundary_sweep src/mow_boundary_sweep_main.cpp)
+add_executable(mow_tests tests/cpp/test_mowing_main.cpp)
+
 # Sanitizer variant, Linux/GCC only. The numbers and clean sanitizer run
 # committed under docs/ come from this build; MSVC has /fsanitize=address
 # but no UBSan, so the option is gated rather than silently doing something
@@ -32,4 +39,9 @@ if(ENABLE_SANITIZERS)
   target_compile_options(sprayer_tests_asan PRIVATE -fsanitize=address,undefined
                          -fno-omit-frame-pointer -g -O1)
   target_link_options(sprayer_tests_asan PRIVATE -fsanitize=address,undefined)
+
+  add_executable(mow_tests_asan tests/cpp/test_mowing_main.cpp)
+  target_compile_options(mow_tests_asan PRIVATE -fsanitize=address,undefined
+                         -fno-omit-frame-pointer -g -O1)
+  target_link_options(mow_tests_asan PRIVATE -fsanitize=address,undefined)
 endif()
